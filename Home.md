@@ -18,9 +18,8 @@ Atualmente, o projeto oferece duas aplicações:
 
 Maiores informações podem ser encontradas no manual:
 
-- [HTML completo em uma página](#)
-- [HTML com uma página por capítulo](#)
-- [PDF](#)
+- [HTML completo em uma página](https://github.com/gportugol/gpt/wiki/Manual)
+- [PDF](https://github.com/user-attachments/files/23316204/manual.pdf)
 
 ---
 
@@ -70,19 +69,14 @@ Vídeos (640x480, com áudio):
 
 ## Downloads
 
-### Arquivos fonte
-- **GPT versão 1.0 (08/04/2006)**
-- **GPTEditor 1.0 (08/04/2006)**
-
-### Executáveis para Windows
-- **GPT versão 1.0 (08/04/2006) - Win32**
+[Tabela de releases](https://github.com/gportugol/gpt/wiki/Releases)
 
 ---
 
 ## Contato
 
 Deseja participar, tirar dúvidas, oferecer feedback ou correções (patches)?  
-Assine a **lista de discussão** do projeto!
+Assine abre uma Issue ou Merge Request
 
 Usuários são bem-vindos para:
 
@@ -221,9 +215,3 @@ Os aplicativos do projeto são distribuídos sob a **GNU General Public License 
 O código-fonte é livre e pode ser estudado, modificado e redistribuído conforme os termos da licença.
 
 > ⚠️ A tradução da GPL para português é apenas informativa e **não tem validade legal**.
-
----
-
-**Autor:** Thiago Silva  
-**Data:** 22/03/2007  
-**Hospedagem:** BerliOS Developer

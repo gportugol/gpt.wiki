@@ -3,7 +3,7 @@
 Esta lista reúne monografias, artigos científicos, livros e trabalhos acadêmicos
 que mencionam ou utilizam o G-Portugol como ferramenta de ensino de programação.
 
-Se quiser aparecer aqui, abra uma issue com o pedido
+Se quiser aparecer aqui, [abra uma issue com o pedido](https://github.com/gportugol/gpt/issues)
 
 ## Referências Bibliográficas
 

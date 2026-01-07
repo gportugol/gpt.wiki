@@ -19,7 +19,7 @@ Atualmente, o projeto oferece duas aplicações:
 Maiores informações podem ser encontradas no manual:
 
 - [HTML completo em uma página](https://github.com/gportugol/gpt/wiki/Manual)
-- [PDF](https://github.com/user-attachments/files/23316204/manual.pdf)
+- [PDF](https://github.com/gportugol/gpt/releases/download/1.2.0/manual.pdf)
 
 ---
 

@@ -5,7 +5,7 @@ Autor: Thiago Silva
 
 ## PDF
 
-[Manual no formato PDF](https://github.com/user-attachments/files/23316204/manual.pdf)
+[Manual no formato PDF](https://github.com/gportugol/gpt/releases/download/1.2.0/manual.pdf)
 
 ## Resumo
 

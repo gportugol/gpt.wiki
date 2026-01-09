@@ -45,6 +45,12 @@ Se quiser aparecer aqui, [abra uma issue com o pedido](https://github.com/gportu
 
 ## Artigos Científicos e Anais de Congressos
 
+### INVESTIGAÇÃO E EXTENSÃO DE UMA FERRAMENTA PARA AUXÍLIO AO ENSINO DE ALGORITMOS EM AMBIENTES GNU/LINUX – G-PORTUGOL
+
+- **Autores:** Adorilson Bezerra de Araújo
+- **Publicação:** XVI ENCONTRO DE PESQUISA E EXTENSÃO - XVI ENCOPE/UERN – Mossoró - 14 a 16 de abril de 2010
+- **Link:** [UERN](https://www.uern.br/encope/resumos/arquivos/3049.htm)
+
 ### Um estudo sobre a aprendizagem de lógica de programação por demonstração
 
 - **Autores:** Cláudia Ferreira, Flávio Gonzaga
@@ -74,6 +80,12 @@ Se quiser aparecer aqui, [abra uma issue com o pedido](https://github.com/gportu
 - **Link:** [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/8586685/metrics#metrics)
 
 ## 🎓 Trabalhos de Conclusão de Curso (TCC) e Dissertações
+
+### Investigação e extensão de uma ferramenta para auxílio ao ensino de algoritmos em ambiente GNU/Linux - G-Portugol
+
+- **Autor:** Adorilson Bezerra de Araújo
+- **Instituição:** Universidade do Estado do Rio Grande do Norte (UERN)
+- **Link:** [slideshare](https://www.slideshare.net/slideshow/investigao-e-extenso-de-uma-ferramenta-para-auxlio-ao-ensino-de-algoritmos-em-ambiente-gnulinux-gportugol/6902134)
 
 ### Implementação de um Ambiente de Desenvolvimento Integrado para Compilar, Executar e Depurar Pseudocódigo Estruturado em Browsers
 

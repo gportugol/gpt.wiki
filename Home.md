@@ -18,7 +18,7 @@ Atualmente, o projeto oferece duas aplicações:
 
 Maiores informações podem ser encontradas no manual:
 
-- [HTML completo em uma página](https://github.com/gportugol/gpt/wiki/Manual)
+- [HTML completo em uma página](https://gportugol.readthedocs.io/pt-br/stable/)
 - [PDF](https://github.com/gportugol/gpt/releases/download/1.2.0/manual.pdf)
 
 ---

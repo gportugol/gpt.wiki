@@ -115,7 +115,7 @@ Se quiser aparecer aqui, [abra uma issue com o pedido](https://github.com/gportu
 
 - **Instituição:** Instituto Federal do Espírito Santo (IFES)
 - **Tipo:** Produto Educacional
-- **Link:** [PDF - IFES](https://repositorio.ifes.edu.br/bitstream/handle/123456789/693/PRODUTO_EDUCACIONAL_Curso_B%C3%A1sico_Programa%C3%A7%C3%A3o_Computadores_Adolescentes.pdf?sequence=2&isAllowed=y)
+- **Link:** [PDF - IFES](https://repositorio.ifes.edu.br/server/api/core/bitstreams/bb36f483-bef8-444a-9d66-ad381c373a89/content)
 
 ### Material Didático - Univates
 
@@ -134,7 +134,7 @@ Se quiser aparecer aqui, [abra uma issue com o pedido](https://github.com/gportu
 ### Parecer Nº 851/2024 - Conselho Estadual de Educação do Ceará
 
 - **Órgão:** CEE-CE
-- **Link:** [PDF](https://www.cee.ce.gov.br/wp-content/uploads/sites/49/2024/02/PARECER-N%C2%B0-851-2024.pdf)
+- **Link:** [PDF](https://legislacao.cee.ce.gov.br/media/publicacoes/pareceres/2024/parecer-0851-2024.pdf)
 
 ## Outros Recursos
 
